@@ -84,13 +84,13 @@ public class SquareSortedArray {
                     p++;
                 }
             }
-
+            //covering the left out element if any in positive array
             while(p<Positive.size()){
                 result[r] = Positive.get(p);
                 p++;
                 r++;
             }
-
+            // covering the left out element if any in negative array
             while(n<Negative.size()){
                 result[r] = Negative.get(n);
                 r++;
